@@ -1,20 +1,20 @@
 {
-  "name": "andi",
-  "package": "andi",
-  "version": "1.0.0",
-  "title": "مكتبة andi — مكتبة andi للغة APL للغة APL",
-  "description": "مكتبة andi للغة APL. كلمات عربية للغة APL تلف حزمة andi.",
-  "entry": "andi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "andi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "andi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-andi"
+ "name": "andi",
+ "package": "andi",
+ "version": "1.0.0",
+ "title": "مكتبة andi للغة APL",
+ "description": "مكتبة andi للغة APL. كلمات عربية للغة APL تلف حزمة andi.",
+ "entry": "andi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "andi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "andi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-andi"
 }
