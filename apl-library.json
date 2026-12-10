@@ -3,7 +3,7 @@
  "package": "andi",
  "version": "1.0.0",
  "title": "مكتبة andi للغة APL",
- "description": "مكتبة andi للغة APL. كلمات عربية للغة APL تلف حزمة andi.",
+ "description": "حقن التبعيات عبر التعليقات بأسماء عربية: بناء الخطة وتجهيز الوسائط النهائية.",
  "entry": "andi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
